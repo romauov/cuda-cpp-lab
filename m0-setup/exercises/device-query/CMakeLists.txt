@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.24)
+project(device-query LANGUAGES CXX CUDA)
+find_package(CUDAToolkit REQUIRED)
+add_executable(device-query device-query.cu)
+target_link_libraries(device-query PRIVATE CUDA::cudart)

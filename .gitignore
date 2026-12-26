@@ -1,0 +1,41 @@
+# Сборка
+build/
+build-*/
+cmake-build-*/
+dist/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# CUDA
+*.ptx
+*.cubin
+*.fatbin
+*.nvvprof
+*.qdrep
+*.qdstrm
+*.ncu-rep
+*.nsys-rep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.pt
+*.pth
+
+# Данные (большие датасеты в репо не кладём)
+data/
+!data/.gitkeep
+
+# IDE и ОС
+.vscode/
+.idea/
+.DS_Store
