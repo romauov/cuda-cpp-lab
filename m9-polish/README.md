@@ -49,6 +49,7 @@
 - Свои ворклоги M3–M8 (главный источник — портфолио защищается своими цифрами)
 - GPU MODE и NVIDIA blogs — для сверки формулировок
 - Типовые вопросы CUDA-интервью — собираем в exercises/ по ходу всего курса
+- Deep-ML Interview Prep — https://www.deep-ml.com/interview-prep (доп. тренажёр, см. [deep-ml.md](../deep-ml.md))
 
 ## Повторное прохождение
 

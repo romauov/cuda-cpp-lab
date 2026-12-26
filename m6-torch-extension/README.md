@@ -54,6 +54,7 @@
 - Custom C++/CUDA Extensions tutorial: https://pytorch.org/tutorials/advanced/cpp_extension.html
 - `torch.utils.cpp_extension` API: https://pytorch.org/docs/stable/cpp_extension.html
 - PyTorch autograd mechanics (обзорно): https://pytorch.org/docs/stable/notes/autograd.html
+- Deep-ML (доп. задачи по M6): [подборка](../deep-ml.md#m6--интеграция-в-pytorch)
 
 ## Повторное прохождение
 

@@ -62,6 +62,7 @@ coalescing, shared memory, bank conflicts, атомарные операции, 
 - Nsight Compute — метрики и stall reasons: https://docs.nvidia.com/nsight-compute/
 - CUB (DeviceReduce и др.): https://github.com/NVIDIA/cccl
 - Compute Sanitizer: https://docs.nvidia.com/cuda/compute-sanitizer/
+- Deep-ML (доп. задачи по M4): [подборка](../deep-ml.md#m4--память-и-синхронизация)
 
 ## Повторное прохождение
 

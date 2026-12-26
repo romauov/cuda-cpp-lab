@@ -65,6 +65,7 @@
 - PyTorch 60-minute blitz: https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html
 - torch.profiler: https://pytorch.org/tutorials/recipes/recipes/profiler_recipe.html
 - Разборы на GPU MODE (обзорно, вернёмся в M7–M8): https://github.com/gpu-mode/lectures
+- Deep-ML (доп. задачи по M2): [подборка](../deep-ml.md#m2--pytorch-минимум)
 
 ## Повторное прохождение
 

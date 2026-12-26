@@ -64,6 +64,7 @@ nvcc -V                       # версия компилятора
 - CUDA Downloads: https://developer.nvidia.com/cuda-downloads
 - CUDA Installation Guide: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/
 - cuda-samples: https://github.com/NVIDIA/cuda-samples
+- Deep-ML (доп. задачи, в M0 не нужны): [подборка по модулям](../deep-ml.md)
 
 ## Повторное прохождение
 

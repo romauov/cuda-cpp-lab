@@ -79,6 +79,7 @@
 - PTX ISA (TMA, mbarrier): https://docs.nvidia.com/cuda/parallel-thread-execution/
 - NVIDIA blogs про Hopper архитектуру (TMA, thread block clusters)
 - GPU MODE лекции (CUTLASS, TMA): https://github.com/gpu-mode/lectures
+- Deep-ML (доп. задачи по M8): [подборка](../deep-ml.md#m8--экосистема-и-инференс)
 
 ## Повторное прохождение
 

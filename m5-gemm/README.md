@@ -84,6 +84,7 @@ vLLM, промпт ~42k токенов → TTFT 3.7–4.5 с на каждом �
 - GPU MODE лекции по GEMM (обзорно): https://github.com/gpu-mode/lectures
 - Best Practices Guide (разделы про память и инструкции)
 - Nsight Compute: https://docs.nvidia.com/nsight-compute/
+- Deep-ML (доп. задачи по M5): [подборка](../deep-ml.md#m5--оптимизация-gemm)
 
 ## Повторное прохождение
 

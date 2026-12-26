@@ -64,6 +64,7 @@ m6-torch-extension/  — интеграция ядра в PyTorch
 m7-ml-kernels/       — softmax / LayerNorm / mini-attention
 m8-ecosystem/        — библиотеки, чтение чужих ядер, Hopper-теория
 m9-polish/           — полировка портфолио, мок-интервью
+deep-ml.md           — дополнительный (необязательный) банк задач Deep-ML по модулям
 ```
 
 Каждый модуль:
@@ -152,5 +153,6 @@ worklog.md     — замеры и результаты прогонов
 - CCCL (Thrust + CUB + libcu++) — https://github.com/NVIDIA/cccl
 - PyTorch C++/CUDA extension tutorial — https://pytorch.org/tutorials/advanced/cpp_extension.html
 - Learn the Basics (PyTorch) — https://pytorch.org/tutorials/
+- Deep-ML — банк дополнительных задач по модулям (необязательно): [deep-ml.md](deep-ml.md)
 
 **C++:** learncpp.com (основной бесплатный учебник), cppreference.com.

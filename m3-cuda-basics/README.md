@@ -62,6 +62,7 @@
 - Nsight Compute docs: https://docs.nvidia.com/nsight-compute/
 - Nsight Systems docs: https://docs.nvidia.com/nsight-systems/
 - PMPP, главы 2–4 (точечно)
+- Deep-ML (доп. задачи по M3): [подборка](../deep-ml.md#m3--cuda-основы)
 
 ## Повторное прохождение
 

@@ -60,6 +60,7 @@
 - FlashAttention paper/blog (обзорно, для конспекта): https://arxiv.org/abs/2205.14135
 - PMPP, глава про attention (точечно)
 - PyTorch SDPA docs: https://pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html
+- Deep-ML (доп. задачи по M7): [подборка](../deep-ml.md#m7--ml-ядра)
 
 ## Повторное прохождение
 
