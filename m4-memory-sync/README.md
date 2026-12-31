@@ -28,8 +28,11 @@ coalescing, shared memory, bank conflicts, атомарные операции, 
   2. последовательное сжатие + divergence-ловушка →
   3. shared memory per-block →
   4. warp shuffle (`__shfl_down_sync`) — без shared на финальном уровне;
-- атомики: `atomicAdd` и когда он дорог; `exercises/histogram/` — гистограмма на global-атомиках,
+- атомики: `atomicAdd`, `atomicCAS` и когда он дорог; `__threadfence`/memory fence — зачем;
+  `exercises/histogram/` — гистограмма на global-атомиках,
   потом версия с shared-гистограммой per-block (сравнить);
+- warp-примитивы: `__shfl_sync`/`__shfl_down_sync`, `__syncwarp`, `__ballot_sync`;
+  `volatile` для разделяемых данных — где нужен и почему не заменяет `__syncthreads`;
 - `compute-sanitizer --racecheck` — специально сломать редукцию (убрать `__syncthreads`),
   поймать race, починить.
 
@@ -52,6 +55,7 @@ coalescing, shared memory, bank conflicts, атомарные операции, 
 - [ ] Объясняю coalescing с цифрами из своего же `ncu`-отчёта
 - [ ] Нахожу bank conflict по коду и чиню padding'ом
 - [ ] Пишу warp-shuffle редукцию с нуля, без конспекта
+- [ ] Объясняю, зачем `volatile`, `__threadfence` и `atomicCAS`, и чем они отличаются от `__syncthreads`
 - [ ] Специально ломаю синхронизацию и ловлю это racecheck'ом
 - [ ] Могу объяснить, почему высокий occupancy не гарантирует скорость
 

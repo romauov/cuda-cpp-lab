@@ -12,6 +12,11 @@
 ### Неделя 1 — модель исполнения и первый kernel
 
 - Программная модель: host/device, kernel launch, grid → block → thread → warp;
+- квалификаторы CUDA C++: `__global__`, `__device__`, `__host__`, `__shared__`,
+  `__constant__`, `__managed__`, `__restrict__`, `__launch_bounds__` (пока — что означает
+  каждый; `__restrict__` и `__launch_bounds__` глубже в M4–M5);
+- типы и переменные: `dim3`, `float2`/`float4`, `size_t`, встроенные `threadIdx`/`blockIdx`/
+  `blockDim`/`gridDim`, `warpSize`;
 - индексация: `blockIdx`, `threadIdx`, `blockDim`, `gridDim` — рисовать схему каждой конфигурации;
 - `cudaMalloc/Free`, `cudaMemcpy` (и что H2D/D2H копирование — самая дорогая часть тривиальных задач);
 - обработка ошибок: свой макрос `CUDA_CHECK` (запуск без проверки ошибок — главный антипаттерн новичка);
@@ -28,6 +33,8 @@
 ### Неделя 3 — замеры и профайлер
 
 - Замер времени: `cudaEvent` (elapsed time между событиями) vs часы хоста — почему второе врёт;
+- асинхронность: потоки (`cudaStream_t`), `cudaMemcpyAsync`, синхронизация stream/event —
+  зачем нужен stream и почему без синхронизации замер врёт;
 - харнесс в `common/bench/` (см. `common/README.md`): прогрев + N повторов + медиана;
 - Nsight Systems (`nsys`): первый трейс — что видно (запуски ядер, копирования, зазоры);
 - Nsight Compute (`ncu`): первый отчёт по kernel — где смотреть время, память, occupancy;
@@ -38,6 +45,9 @@
 
 - `exercises/grayscale/`: RGB→grayscale и threshold по 2D-данным (без IO — просто массивы,
   генерируются в коде);
+- **многофайловая сборка:** вынести ядро и `__device__`-функции в отдельный `.cu`/`.h`,
+  собрать CMake-цель из нескольких файлов (при необходимости — separable compilation,
+  `CUDA_RESOLVE_DEVICE_SYMBOLS`);
 - всё по канону: CUDA_CHECK, проверка корректности, харнесс, отчёт ncu, ворклог.
 
 ## Артефакт
@@ -53,6 +63,8 @@
 - [ ] Каждое моё ядро проверяет ошибки и я могу показать, как находил out-of-bounds через sanitizer
 - [ ] Знаю разницу между замером через events и через часы хоста
 - [ ] Называю пиковую bandwidth своего GPU и сколько % выжимает мой copy-kernel
+- [ ] Объясняю назначение квалификаторов `__global__`/`__device__`/`__host__`/`__shared__`/`__restrict__`
+- [ ] Собираю CUDA-проект из нескольких `.cu`/`.h` через CMake
 
 ## Материалы
 

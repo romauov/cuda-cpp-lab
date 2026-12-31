@@ -40,7 +40,9 @@ Performance: a Worklog» — https://siboehm.com/articles/22/CUDA-MMM
 
 ### Неделя 4 — векторизация и вылизывание
 
-- Версия `v4-vectorized`: `float4`-загрузки, выравнивание, unrolling;
+- Версия `v4-vectorized`: `float4`-загрузки, `reinterpret_cast<float4*>` и требование
+  выравнивания 16 байт, unrolling (`#pragma unroll`), `__restrict__` для указателей без
+  алиасинга;
 - `__launch_bounds__`, балансировка block size, eviction-политики (если дают эффект);
 - разбор через `ncu`: что осталось узким местом и почему.
 

@@ -18,6 +18,8 @@
   → наш kernel;
 - проверки входов через `TORCH_CHECK`: device (cuda vs cpu), dtype, contiguous, размеры —
   на каждом чек-е пишем, что он ловит;
+- шаблоны по типу данных: `AT_DISPATCH_FLOATING_TYPES` (зачем нужен dispatch по dtype и как
+  он связан с шаблонами из M1) — обзорно;
 - `exercises/relu-ext/`: простейший op (ReLU) — пройти весь цикл с минимальным kernel'ом.
 
 ### Неделя 2 — свой осмысленный op
