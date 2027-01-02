@@ -1,6 +1,11 @@
 # M5. Оптимизация GEMM — главный портфолио-ворклог (4–5 недель, ~35 ч)
 
 > Старт: скопируй `common/templates/notes.md` и `worklog.md` сюда.
+> **Сначала теория:** [`theory.md`](theory.md).
+
+**Требует:** M1 (эталон matmul/GFLOPS), M3 (bandwidth, замеры, `ncu`), M4 (shared memory,
+tiling, occupancy).
+**Даёт для:** M6 (prefill/decode, roofline для vLLM), M8 (GEMM/attention-ядра и расширение).
 
 ## Цель модуля
 
@@ -49,7 +54,7 @@ Performance: a Worklog» — https://siboehm.com/articles/22/CUDA-MMM
 ### Неделя 5 — сравнение с эталоном и отчёт
 
 - Замер `cublasSgemm` на тех же размерах — честная планка (не cuBLASLt/tensor-core версии —
-  это будет отдельный разговор в M8);
+  это будет отдельный разговор в M6);
 - финальный ворклог: таблица всех версий (время, GFLOPS, % от cuBLAS, % от roofline),
   по каждой версии — «что сделал → что дало → почему»;
 - итоговый вывод: где упёрлись, что бы делали дальше (кратко, на языке roofline).
